@@ -50,6 +50,13 @@ Una vez publicado:
 
 ---
 
+### 🔐 Privacidad e Inicio de Sesión con Google Drive
+
+* **Tu privacidad primero:** **GameSaveCloud** utiliza el permiso restringido `drive.file`. Esto significa que la aplicación **únicamente puede acceder a la carpeta `GameSaveCloud` y a las partidas que ella misma crea**—no puede leer, modificar ni borrar ninguno de tus documentos personales, fotos u otros archivos en Google Drive.
+* **Aviso "Google no ha verificado esta aplicación":** Al ser un proyecto independiente y gratuito sin verificación comercial de Google, aparecerá una pantalla de advertencia estándar la primera vez que conectes tu cuenta. Para continuar con normalidad, haz clic en **Configuración avanzada** → **Ir a GameSaveCloud (no seguro)** y concede el permiso a su carpeta.
+
+---
+
 ## 🔄 Actualizaciones Automáticas
 
 La aplicación incluye un verificador integrado en **Ajustes > Buscar actualizaciones (GitHub)** que descarga e instala nuevas versiones automáticamente sin perder tus partidas ni configuración.
