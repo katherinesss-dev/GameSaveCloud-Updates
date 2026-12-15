@@ -43,8 +43,11 @@
 
 ---
 
-## 🚀 Installation & Usage
+## 🚀 Installation & Usage *(Coming Soon)*
 
+> **⏳ Status:** **GameSaveCloud v2.0.0** is currently in final testing. The pre-compiled **`GameSaveCloud.exe`** will be available in the [**Releases**](https://github.com) tab very soon!
+
+Once released:
 1. Go to the [**Releases**](https://github.com) page.
 2. Download the latest **`GameSaveCloud.exe`**.
 3. Run it directly — no installation required.
