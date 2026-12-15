@@ -55,6 +55,12 @@ Once released:
 
 ---
 
+### 🔐 Privacy & Google Drive Sign-In Note
+
+* **Your Privacy First:** **GameSaveCloud** uses the restricted `drive.file` permission. This means the app **can only access the specific `GameSaveCloud` folder and save files it creates**—it cannot read, modify, or delete any of your personal documents, photos, or other files on Google Drive.
+* **"Google hasn't verified this app" Warning:** Because this is a free, independent project without commercial verification, Google will display a standard warning screen the first time you connect your account. To proceed safely, click **Advanced** → **Go to GameSaveCloud (unsafe)** and grant folder permission.
+
+
 ## 🔄 Auto-Updates
 
 Built-in updater under **Settings > Check for updates (GitHub)** automatically downloads and installs new releases without losing your saves or configuration.
