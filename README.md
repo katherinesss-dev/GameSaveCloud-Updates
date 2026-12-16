@@ -32,7 +32,7 @@
 
 ## 📸 Screenshots
 
-* **Main Library (Obsidian Glass):** 
+* **Main Library (Steam Deep Blue):** 
   <img width="1343" height="769" alt="image" src="https://github.com/user-attachments/assets/07cb032d-bf4e-4e1b-a670-42142876921d" />
 
 * **Steam Hero Detail & Timeline:** 
