@@ -1,22 +1,26 @@
-# Terms of Service — GameSaveCloud
+# Terms of Use & End-User License Agreement (EULA) — GameSaveCloud
 
-**Last updated:** December 15, 2026
+**Last Updated:** December 2026
 
-By downloading, installing, or using **GameSaveCloud** ("the Application"), you agree to the following terms:
+By downloading, installing, or using **GameSaveCloud** ("the Software"), you agree to the following terms:
 
-## 1. Intended Use
-GameSaveCloud is a free personal utility designed solely for backing up, organizing, and restoring your own legitimate video game save files. You agree not to use the Application to distribute copyrighted game files or violate the terms of service of any third-party cloud storage provider (such as Google Drive, OneDrive, MEGA, or Dropbox).
+### 1. Grant of License
+You are granted a personal, non-exclusive, non-transferable, revocable license to use the compiled executable of **GameSaveCloud** on your personal Windows devices solely for backing up and managing your legitimate game save files.
 
-## 2. User Responsibility
-* You are responsible for verifying the local save directory paths configured for each game.
-* While GameSaveCloud includes built-in safeguards (such as the Anti-Corruption Size Shield and pre-restore local backups), you are encouraged to maintain independent backups of irreplaceable save data.
+### 2. Restrictions (No Reverse Engineering or Redistribution)
+You expressly agree **NOT** to:
+* Decompile, disassemble, reverse engineer, extract, or attempt to derive the source code, embedded assets, or internal architecture of the Software.
+* Copy, modify, adapt, translate, or create derivative works based on the Software.
+* Redistribute, sell, rent, lease, or host the Software on third-party platforms without prior written permission from the author.
 
-## 3. Disclaimer of Warranty ("As-Is")
-The Application is provided **"as is"**, without warranty of any kind, express or implied. In no event shall the developer be held liable for any data loss, corrupted save files, or damages arising from the use or inability to use the Application.
+### 3. User Responsibility & Third-Party Services
+* You are solely responsible for selecting the correct save directories and maintaining local backups of critical game data.
+* When connecting third-party cloud providers (such as Google Drive, OneDrive, MEGA, or Dropbox), you agree to comply with their respective Terms of Service.
 
-## 4. Updates & Modifications
-The developer may release updates, new features, or changes to these terms at any time through the official GitHub repository.
+### 4. Disclaimer of Warranty ("As-Is")
+The Software is provided **"AS IS"**, without warranty of any kind, express or implied. In no event shall the author be liable for any data loss, corrupted save files, or damages arising from the use of the Software.
 
-## 5. Contact
-For support or inquiries regarding these Terms of Service, contact: **nespaisgamer@hotmail.com**
+### 5. Contact
+For permissions, support, or inquiries, please contact: **katherinesss.dev** via [GitHub](https://github.com).
+
 
